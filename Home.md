@@ -1,3 +1,1 @@
-Welcome to the rallex wiki!
-
-Lorem Ipsum
+Testing Webhook
